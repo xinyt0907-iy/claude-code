@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cmd /c \"where git 2>&1\")",
+      "PowerShell(wsl git --version 2>&1)"
+    ]
+  }
+}
